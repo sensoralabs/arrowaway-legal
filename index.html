@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arrow Away — Privacy Policy, Terms &amp; EU Trader Info | Sensora Labs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #F6EFE2;
+      --surface-paper: #FFFDF9;
+      --border-tan: #E2D6C1;
+      --dot-beige: #DFD3BE;
+      --ink-brown: #5C4328;
+      --ink-muted: #7D6449;
+      --accent-orange: #D97724;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-cream);
+      background-image: radial-gradient(var(--dot-beige) 1.5px, transparent 1.5px);
+      background-size: 24px 24px;
+      color: var(--ink-brown);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--surface-paper);
+      border: 1px solid var(--border-tan);
+      border-radius: 20px;
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(92, 67, 40, 0.06);
+      margin-bottom: 20px;
+    }
+
+    .logo-wrap {
+      width: 84px;
+      height: 84px;
+      margin: 0 auto 14px;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1.5px solid var(--border-tan);
+      background: var(--bg-cream);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink-brown);
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: var(--ink-muted);
+      margin-top: 4px;
+      font-weight: 500;
+    }
+
+    .nav-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .nav-pills a {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-brown);
+      background: var(--bg-cream);
+      border: 1px solid var(--border-tan);
+      padding: 8px 14px;
+      border-radius: 999px;
+      transition: all 0.15s ease;
+    }
+
+    .nav-pills a:hover {
+      background: var(--ink-brown);
+      color: var(--surface-paper);
+    }
+
+    section.card {
+      background: var(--surface-paper);
+      border: 1px solid var(--border-tan);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 20px rgba(92, 67, 40, 0.04);
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--ink-brown);
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-tan);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink-brown);
+      margin: 18px 0 6px;
+    }
+
+    p {
+      font-size: 14.5px;
+      color: var(--ink-brown);
+      margin-bottom: 12px;
+    }
+
+    ul {
+      margin: 8px 0 14px 20px;
+      font-size: 14.5px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #FDF1E4;
+      color: var(--accent-orange);
+      border: 1px solid #F3D1AE;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .trader-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      background: var(--bg-cream);
+      border: 1px solid var(--border-tan);
+      border-radius: 14px;
+      padding: 16px;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    .trader-row strong {
+      display: inline-block;
+      min-width: 170px;
+      color: var(--ink-brown);
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--surface-paper);
+      background: var(--ink-brown);
+      padding: 9px 16px;
+      border-radius: 12px;
+    }
+
+    .social-btn.accent {
+      background: var(--accent-orange);
+    }
+
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-top: 24px;
+    }
+
+    a.inline-link {
+      color: var(--accent-orange);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo-wrap">
+        <img src="./icon.png" alt="Arrow Away App Logo" />
+      </div>
+      <h1>Arrow Away</h1>
+      <p class="subtitle">Published by Sensora Labs &bull; Legal, Privacy &amp; Compliance Portal</p>
+      <div class="nav-pills">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms &amp; Conditions</a>
+        <a href="#eu-trader">EU DSA Trader Info</a>
+        <a href="#contact">Contact &amp; Socials</a>
+      </div>
+    </header>
+
+    <!-- PRIVACY POLICY -->
+    <section id="privacy" class="card">
+      <span class="badge">Effective Date: December 5, 2026</span>
+      <h2>1. Privacy Policy</h2>
+      <p>
+        <strong>Sensora Labs</strong> ("we", "our", or "us") built the <strong>Arrow Away</strong> mobile puzzle game as an ad-supported, offline-first experience. This Privacy Policy explains how information is handled when you use our application.
+      </p>
+
+      <h3>Information We Collect &amp; Local Storage</h3>
+      <p>
+        <strong>Arrow Away</strong> does not require account registration, login, or personal profile submission. Your game progress, unlocked levels, coins, stars, and theme preferences are stored locally on your device.
+      </p>
+
+      <h3>Third-Party Advertising (Google AdMob)</h3>
+      <p>
+        We use <strong>Google AdMob</strong> to display banner and interstitial advertisements. Google and its advertising partners may collect and process certain device identifiers to serve and measure ads, including:
+      </p>
+      <ul>
+        <li>Google Advertising ID (AAID) and device identifiers</li>
+        <li>Approximate location (derived from IP address)</li>
+        <li>App interaction, ad impression data, and crash/diagnostic logs</li>
+      </ul>
+      <p>
+        Learn how Google uses data from apps that use its services at
+        <a class="inline-link" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google Privacy &amp; Terms</a>.
+      </p>
+
+      <h3>GDPR (EEA/UK) &amp; CCPA Privacy Rights</h3>
+      <p>
+        Users in the European Economic Area (EEA), the United Kingdom, and California can manage ad personalization preferences through their device settings (<em>Settings &gt; Google &gt; Ads</em>) or via the in-app consent prompt where applicable.
+      </p>
+
+      <h3>Children’s Privacy</h3>
+      <p>
+        <strong>Arrow Away</strong> is intended for a general audience and does not knowingly collect personally identifiable information from children under 13.
+      </p>
+    </section>
+
+    <!-- TERMS & CONDITIONS -->
+    <section id="terms" class="card">
+      <h2>2. Terms &amp; Conditions</h2>
+      <p>
+        By downloading or playing <strong>Arrow Away</strong>, you agree to these Terms &amp; Conditions.
+      </p>
+      <ul>
+        <li><strong>License:</strong> Sensora Labs grants you a personal, non-exclusive, non-transferable, revocable license to use the app for personal entertainment.</li>
+        <li><strong>Virtual Items:</strong> In-game coins, hints, power-ups, and visual themes have no real-world monetary value and cannot be exchanged for cash.</li>
+        <li><strong>Intellectual Property:</strong> All game mechanics, puzzle masks, artwork, logos, audio, and code are the property of Sensora Labs.</li>
+        <li><strong>Disclaimer:</strong> The app is provided "as is" without warranties of any kind. Uninstalling the app or clearing app storage may reset locally saved progress.</li>
+      </ul>
+    </section>
+
+    <!-- EU DIGITAL SERVICES ACT (DSA) TRADER DISCLOSURE -->
+    <section id="eu-trader" class="card">
+      <span class="badge">EU Regulation (EU) 2022/2065 (DSA)</span>
+      <h2>3. EU Digital Services Act — Trader &amp; Developer Disclosure</h2>
+      <p>
+        In accordance with Article 30 of the European Union Digital Services Act (DSA) and Google Play Store distribution requirements for the European Economic Area (EEA), the developer/trader details for <strong>Arrow Away</strong> are provided below:
+      </p>
+      <div class="trader-grid">
+        <div class="trader-row"><strong>Developer / Trader Name:</strong> Sensora Labs (Independent App Studio)</div>
+        <div class="trader-row"><strong>Application Name:</strong> Arrow Away (Package: <code>com.sensoralabs.arrowaway</code>)</div>
+        <div class="trader-row"><strong>Country of Establishment:</strong> India (Rajasthan, IN)</div>
+        <div class="trader-row"><strong>Official Support Email:</strong> <a class="inline-link" href="mailto:sensoralabs@gmail.com">sensoralabs@gmail.com</a></div>
+        <div class="trader-row"><strong>Compliance Commitment:</strong> Sensora Labs certifies that all digital products offered on Google Play comply with applicable European Union consumer protection and digital safety laws.</div>
+      </div>
+    </section>
+
+    <!-- CONTACT & SOCIALS -->
+    <section id="contact" class="card">
+      <h2>4. Contact &amp; Official Social Channels</h2>
+      <p>
+        For support, bug reports, privacy requests, or business inquiries, reach us directly via email or our official developer channels:
+      </p>
+      <p>
+        <strong>Email:</strong> <a class="inline-link" href="mailto:sensoralabs@gmail.com">sensoralabs@gmail.com</a>
+      </p>
+      <div class="social-links">
+        <a class="social-btn accent" href="https://www.instagram.com/bhairavbuilds/" target="_blank" rel="noopener">Instagram (@bhairavbuilds)</a>
+        <a class="social-btn" href="https://www.facebook.com/BhairavBuilds" target="_blank" rel="noopener">Facebook (BhairavBuilds)</a>
+        <a class="social-btn" href="https://x.com/BhairavBuilds" target="_blank" rel="noopener">X / Twitter (@BhairavBuilds)</a>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Sensora Labs. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
